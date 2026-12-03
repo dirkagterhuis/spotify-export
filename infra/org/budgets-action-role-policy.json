@@ -1,0 +1,14 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "AttachAndDetachOnlyTheDenyAllScpOnOnlyTheSpotifyExportOu",
+            "Effect": "Allow",
+            "Action": ["organizations:AttachPolicy", "organizations:DetachPolicy"],
+            "Resource": [
+                "arn:aws:organizations::<MANAGEMENT_ACCOUNT_ID>:policy/<ORG_ID>/service_control_policy/<DENY_ALL_SCP_ID>",
+                "arn:aws:organizations::<MANAGEMENT_ACCOUNT_ID>:ou/<ORG_ID>/<SPOTIFY_EXPORT_OU_ID>"
+            ]
+        }
+    ]
+}

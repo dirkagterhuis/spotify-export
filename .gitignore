@@ -8,3 +8,5 @@ web/.env*.local
 # so an old copy can't end up in a commit by accident.
 local.yml
 *.pem
+# Real AWS IDs for the placeholders in infra/ (kept out of the public repo)
+*.local.md
