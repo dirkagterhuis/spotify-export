@@ -1,0 +1,3 @@
+# Copy to terraform.tfvars (gitignored) and fill in the real value.
+# Terraform loads terraform.tfvars automatically.
+member_account_id = "<MEMBER_ACCOUNT_ID>"

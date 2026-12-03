@@ -2,6 +2,10 @@
   "scripts": {
     "check:types": "tsc -p tsconfig.json --noEmit && tsc -b web",
     "format": "prettier --write .",
+    "infra:init": "terraform -chdir=infra init",
+    "infra:fmt": "terraform -chdir=infra fmt -recursive",
+    "infra:fmt:check": "terraform -chdir=infra fmt -recursive -check",
+    "infra:validate": "terraform -chdir=infra validate",
     "lint": "eslint .",
     "test": "vitest",
     "test:run": "vitest run",

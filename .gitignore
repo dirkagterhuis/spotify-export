@@ -10,3 +10,11 @@ local.yml
 *.pem
 # Real AWS IDs for the placeholders in infra/ (kept out of the public repo)
 *.local.md
+# Terraform (step 11): provider downloads, local state and plans, real variable values.
+# .terraform.lock.hcl IS committed (it pins the exact provider build).
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+*.tfvars
